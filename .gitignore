@@ -1,0 +1,21 @@
+# Backups & editor swap files
+*.bak
+*.bak.*
+*~
+*.swp
+*.swo
+
+# Secrets, keys & sensitive local state
+*secret*
+*token*
+*credential*
+*.pem
+*.key
+*.asc
+*.gpg
+.env
+.env.*
+*history*
+id_ed25519*
+id_rsa*
+known_hosts
